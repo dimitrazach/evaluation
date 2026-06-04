@@ -1,0 +1,79 @@
+{
+  "name": "Grassland area",
+  "value": 15,
+  "type": "#ccf24d",
+  "level": "#ccf24d",
+	  "lev": 0,
+  "children": [
+    {
+      "name": "Savanna",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1,
+	           "children": [{
+                "name": "Central",
+                    "value": 7,
+                   "type": "#1f77b4",
+                   "level": "#1f77b4",
+	              "lev": 1,
+            }, {
+                               "name": "Distance",
+                    "value": 7,
+                 "type": "#1f77b4",
+                 "level": "#1f77b4",
+	             "lev": 1,
+            }, {
+                       "name": "MaxFlowMinCut",
+                    "value": 7,
+                    "type": "#1f77b4",
+                "level": "#1f77b4",
+	            "lev": 1,
+            }, {
+                             "name": "ShortestPaths",
+                    "value": 7,
+                  "type": "#1f77b4",
+                 "level": "#1f77b4",
+	         "lev": 1,
+            }, {
+                        "name": "SpanningTree",
+                    "value": 7,
+                         "type": "#1f77b4",
+                        "level": "#1f77b4",
+	                    "lev": 1,
+            }]
+        }, 
+
+
+    {
+      "name": "Prairie",
+      "value": 10,
+       "type": "#1f77b4",
+       "level": "#1f77b4",
+	  "lev": 1
+    },
+    {
+      "name": "Steppe",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1
+    },
+    {
+      "name": "Vegetated area",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1
+    },
+    {
+      "name": "Area of gramanoid or herbaceous vegetation",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1
+    },
+    
+  
+  ]
+}

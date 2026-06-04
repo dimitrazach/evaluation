@@ -1,0 +1,19 @@
+{
+  "name": "Area of cropland",
+  "value": 15,
+  "type": "#e6cc4d",
+  "level": "#e6cc4d",
+	  "lev": 0,
+  "children": [
+    {
+      "name": "vegetated area",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1,
+	           "children": []
+        }, 
+
+    
+  ]
+}

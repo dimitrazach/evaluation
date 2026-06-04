@@ -1,0 +1,162 @@
+{
+    "name": "Land",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Arable land",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+          },
+          {
+            "name": "Arable or pasturable land",
+              "value": 17,
+            "type": "#1f77b4",
+             "level": "#1f77b4",
+                "lev": 0,
+              },
+              {
+                "name": "Forest floor",
+                  "value": 17,
+                "type": "#1f77b4",
+                 "level": "#1f77b4",
+                    "lev": 0,
+                  },
+                  {
+                    "name": "Frozen land",
+                      "value": 17,
+                    "type": "#1f77b4",
+                     "level": "#1f77b4",
+                        "lev": 0,
+                      },
+                      {
+                        "name": "Landmass",
+                          "value": 17,
+                        "type": "#1f77b4",
+                         "level": "#1f77b4",
+                            "lev": 0,
+                            "children": [
+                              {
+                                "name": "Planetary landmass",
+                                "value": 7,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2,
+                                "children": [
+                                  {
+                                    "name": "Island",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2,
+                                    "children": [
+                                      {
+                                        "name": "Artificial island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Continental island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2,
+                                        "children": [
+                                          {
+                                            "name": "Land-tied island",
+                                            "value": 7,
+                                            "type": "#1f77b4",
+                                            "level": "#1f77b4",
+                                            "lev": 2
+                                          },
+                                          {
+                                            "name": "Microcontinental island",
+                                            "value": 7,
+                                            "type": "#1f77b4",
+                                            "level": "#1f77b4",
+                                            "lev": 2
+                                          },
+                                         ]
+                                      },
+                                      {
+                                        "name": "Depositional island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2,
+                                        "children": [
+                                          {
+                                            "name": "Barrier island",
+                                            "value": 7,
+                                            "type": "#1f77b4",
+                                            "level": "#1f77b4",
+                                            "lev": 2
+                                          },
+                                             ]
+                                      },
+                                      {
+                                        "name": "Ephemeral island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Lake island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Mangrove island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Oceanic island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2,
+                                        "children": [
+                                          {
+                                            "name": "Atoll",
+                                            "value": 7,
+                                            "type": "#1f77b4",
+                                            "level": "#1f77b4",
+                                            "lev": 2
+                                          },
+                                             ]
+                                      },
+                                      {
+                                        "name": "River island",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                    ]
+                                  },
+                                  {
+                                    "name": "Thermokarst",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  },
+                                ]
+                              },
+                            ]
+                          }
+                        ]
+                      }
+                              

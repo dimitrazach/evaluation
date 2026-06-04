@@ -1,0 +1,34 @@
+{
+  "name": "Bush area",
+  "value": 15,
+  "type": "#66FF00",
+  "level": "#66FF00",
+	  "lev": 0,
+  "children": [
+    {
+      "name": "vegetated area",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1,
+	           "children": []
+        }, 
+
+
+    {
+      "name": "area of scrub",
+      "value": 10,
+       "type": "#1f77b4",
+       "level": "#1f77b4",
+	  "lev": 1
+    },
+    {
+      "name": "area of dwarf scrub",
+      "value": 10,
+      "type": "#1f77b4",
+      "level": "#1f77b4",
+	  "lev": 1
+    },
+   
+  ]
+}

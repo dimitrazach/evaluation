@@ -1,0 +1,71 @@
+{
+    "name": "Anthropised terrestrial environmental zone",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Area of developed open space",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+          },
+
+             {
+                                "name": "Area of developed space",
+                                  "value": 17,
+                                "type": "#1f77b4",
+                                 "level": "#ff0000",
+                                    "lev": 1,
+                                    "children": [
+                                      {
+                                        "name": "Area of developed space with high usage intensity",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Area of developed space with medium usage intensity",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Area of developed space with low usage intensity",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                    ]
+                                  },
+                                  {
+                                    "name": "Area of pastureland or hayfields",
+                                      "value": 17,
+                                    "type": "#1f77b4",
+                                     "level": "#1f77b4",
+                                        "lev": 0,
+                                      },
+                                      {
+                                        "name": "Rural area",
+                                          "value": 17,
+                                        "type": "#1f77b4",
+                                         "level": "#1f77b4",
+                                            "lev": 0,
+                                            
+                                          },
+                                          {
+                                            "name": "Rural settlement",
+                                              "value": 17,
+                                            "type": "#1f77b4",
+                                             "level": "#1f77b4",
+                                                "lev": 0,
+                                
+                                              },
+                                            ]
+                                          }
+                                         

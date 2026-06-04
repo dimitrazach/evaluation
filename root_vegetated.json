@@ -1,0 +1,264 @@
+{
+    "name": "Vegetated area",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Area of cropland",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+          },
+          {
+            "name": "Area of evergreen forest",
+              "value": 17,
+            "type": "#1f77b4",
+             "level": "#1f77b4",
+                "lev": 0,
+              },
+              {
+                "name": "Area of lichen-dominated vegetation",
+                  "value": 17,
+                "type": "#1f77b4",
+                 "level": "#1f77b4",
+                    "lev": 0,
+                  },
+                  {
+                    "name": "Area of mixed forest",
+                      "value": 17,
+                    "type": "#1f77b4",
+                     "level": "#1f77b4",
+                        "lev": 0,
+                      },
+                      {
+                        "name": "Area of moss-dominated vegetation",
+                          "value": 17,
+                        "type": "#1f77b4",
+                         "level": "#1f77b4",
+                            "lev": 0,
+                          },
+                          {
+                            "name": "Area of sedge- and forb-dominated herbaceous vegetation",
+                              "value": 17,
+                            "type": "#1f77b4",
+                             "level": "#1f77b4",
+                                "lev": 0,
+                              },
+                              {
+                                "name": "Area of tundra",
+                                  "value": 17,
+                                "type": "#1f77b4",
+                                 "level": "#1f77b4",
+                                    "lev": 0,
+                                    "children": [
+                                      {
+                                        "name": "Area of alpine tundra",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                      {
+                                        "name": "Area of polar tundra",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      },
+                                    ]
+                                  },
+                                  {
+                                    "name": "Area of woody wetland",
+                                      "value": 17,
+                                    "type": "#1f77b4",
+                                     "level": "#1f77b4",
+                                        "lev": 0,
+                                      },
+                                      {
+                                        "name": "Bush area",
+                                          "value": 17,
+                                        "type": "#1f77b4",
+                                         "level": "#1f77b4",
+                                            "lev": 0,
+                                            "children": [
+                                              {
+                                                "name": "Area of dwarf scrub",
+                                                "value": 7,
+                                                "type": "#1f77b4",
+                                                "level": "#1f77b4",
+                                                "lev": 2
+                                              },
+                                              {
+                                                "name": "Area of scrub",
+                                                "value": 7,
+                                                "type": "#1f77b4",
+                                                "level": "#1f77b4",
+                                                "lev": 2
+                                              },
+                                            ]
+                                          },
+                                          {
+                                            "name": "Flower strip",
+                                              "value": 17,
+                                            "type": "#1f77b4",
+                                             "level": "#1f77b4",
+                                                "lev": 0,
+                                                "children": [
+                                                  {
+                                                    "name": "Flower-rich field margin strip",
+                                                    "value": 7,
+                                                    "type": "#1f77b4",
+                                                    "level": "#1f77b4",
+                                                    "lev": 2
+                                                  },
+                                                  
+                                                ]
+                                              },
+                                              {
+                                                "name": "Grassland area",
+                                                  "value": 17,
+                                                "type": "#1f77b4",
+                                                 "level": "#ccf24d",
+                                                    "lev": 0,
+                                                    "children": [
+                                                      {
+                                                        "name": "Area of grammanoid or herbaceous vegetation",
+                                                        "value": 7,
+                                                        "type": "#1f77b4",
+                                                        "level": "#1f77b4",
+                                                        "lev": 2,
+                                                        "children": [
+                                                          {
+                                                            "name": "Area of pastureland or hayfields",
+                                                            "value": 2,
+                                                            "type": "#1f77b4",
+                                                            "level": "#1f77b4",
+                                                            "lev": 2,
+                                                          }
+                                                        ],
+
+                                                      },
+                                                      {
+                                                        "name": "Prairie",
+                                                        "value": 7,
+                                                        "type": "#1f77b4",
+                                                        "level": "#1f77b4",
+                                                        "lev": 2
+                                                      },
+                                                      {
+                                                        "name": "Savanna",
+                                                        "value": 7,
+                                                        "type": "#1f77b4",
+                                                        "level": "#1f77b4",
+                                                        "lev": 2
+                                                      },
+                                                      {
+                                                        "name": "Steppe",
+                                                        "value": 7,
+                                                        "type": "#1f77b4",
+                                                        "level": "#1f77b4",
+                                                        "lev": 2
+                                                      },
+                                                    ]
+                                                  },
+                                                  {
+                                                    "name": "Heath",
+                                                      "value": 17,
+                                                    "type": "#1f77b4",
+                                                     "level": "#1f77b4",
+                                                        "lev": 0,
+                                                      },
+                                                      {
+                                                        "name": "Oasis",
+                                                          "value": 17,
+                                                        "type": "#1f77b4",
+                                                         "level": "#1f77b4",
+                                                            "lev": 0,
+                                                            "children": [
+                                                              {
+                                                                "name": "Desert oasis",
+                                                                "value": 7,
+                                                                "type": "#1f77b4",
+                                                                "level": "#1f77b4",
+                                                                "lev": 2
+                                                              },
+                                                              
+                                                            ]
+                                                          },
+
+                                                          {
+                                                            "name": "Scrubland area",
+                                                              "value": 17,
+                                                            "type": "#1f77b4",
+                                                             "level": "#1f77b4",
+                                                                "lev": 0,
+                                                                "children": [
+                                                                  {
+                                                                    "name": "Chaparral area",
+                                                                    "value": 7,
+                                                                    "type": "#1f77b4",
+                                                                    "level": "#1f77b4",
+                                                                    "lev": 2
+                                                                  },
+                                                                  {
+                                                                    "name": "Coastal scrubland",
+                                                                    "value": 7,
+                                                                    "type": "#1f77b4",
+                                                                    "level": "#1f77b4",
+                                                                    "lev": 2
+                                                                  },
+                                                                  {
+                                                                    "name": "Desert scrubland",
+                                                                    "value": 7,
+                                                                    "type": "#1f77b4",
+                                                                    "level": "#1f77b4",
+                                                                    "lev": 2
+                                                                  },
+                                                                ]
+                                                              },
+                                                              {
+                                                                "name": "Wetland area",
+                                                                  "value": 17,
+                                                                "type": "#1f77b4",
+                                                                 "level": "#1f77b4",
+                                                                    "lev": 0,
+                                                                    "children": [
+                                                                      {
+                                                                        "name": "Area of emergent herbaceous wetland",
+                                                                        "value": 7,
+                                                                        "type": "#1f77b4",
+                                                                        "level": "#1f77b4",
+                                                                        "lev": 2
+                                                                      },
+                                                                      {
+                                                                        "name": "Swamp area",
+                                                                        "value": 7,
+                                                                        "type": "#1f77b4",
+                                                                        "level": "#1f77b4",
+                                                                        "lev": 2
+                                                                      },
+                                                                     
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "name": "Woodland area",
+                                                                      "value": 17,
+                                                                    "type": "#1f77b4",
+                                                                     "level": "#1f77b4",
+                                                                        "lev": 0,
+                                                                        "children": [
+                                                                          {
+                                                                            "name": "Forested area",
+                                                                            "value": 7,
+                                                                            "type": "#1f77b4",
+                                                                            "level": "#1f77b4",
+                                                                            "lev": 2
+                                                                          },
+                                                                                                                  
+                                                                        ]
+                                                                      },
+                                                                    ]
+                                                                  }

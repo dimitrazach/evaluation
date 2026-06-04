@@ -1,0 +1,80 @@
+{
+    "name": "Mine",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Coal mine",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+          },
+          {
+            "name": "Gold mine",
+              "value": 17,
+            "type": "#1f77b4",
+             "level": "#1f77b4",
+                "lev": 0,
+              },
+              {
+                "name": "Iron mine",
+                  "value": 17,
+                "type": "#1f77b4",
+                 "level": "#1f77b4",
+                    "lev": 0,
+                  },
+                  {
+                    "name": "Open-pit mine",
+                      "value": 17,
+                    "type": "#1f77b4",
+                     "level": "#1f77b4",
+                        "lev": 0,
+                        "children": [
+                          {
+                            "name": "Quarry",
+                            "value": 7,
+                            "type": "#1f77b4",
+                            "level": "#9900cc",
+                            "lev": 1,
+                            "children": [
+                              {
+                                "name": "Gravel pit",
+                                "value": 2,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2,
+                              },
+                              {
+                                "name": "Sand pit quarry",
+                                "value": 2,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2,
+                              }
+
+                            ],
+
+                          },
+                          
+                        ]
+                      },
+                      {
+                        "name": "Platinum mine",
+                          "value": 17,
+                        "type": "#1f77b4",
+                         "level": "#1f77b4",
+                            "lev": 0,
+                          },
+                          {
+                            "name": "Uranium mine",
+                              "value": 17,
+                            "type": "#1f77b4",
+                             "level": "#1f77b4",
+                                "lev": 0,
+                              },
+                             
+                                                                    ]
+                                                                  }

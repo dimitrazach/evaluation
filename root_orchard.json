@@ -1,0 +1,119 @@
+{
+    "name": "Farm",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Plantation",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+            "children": [
+              {
+                "name": "Banana plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Coconut plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Coffee plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Cotton plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Oil palm plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Olive grove plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Orchard",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#ff9966",
+                "lev": 1
+              },
+              {
+                "name": "Rice field",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Rubber plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Sisal plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Sugar plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Tea plantation",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Vineyard",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+            ]
+
+          },
+          {
+            "name": "Ranch",
+              "value": 17,
+            "type": "#1f77b4",
+             "level": "#1f77b4",
+                "lev": 0,
+              },
+            ]
+          }
+        
+       

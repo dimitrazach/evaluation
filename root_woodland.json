@@ -1,0 +1,222 @@
+{
+    "name": "Terrestrial biome",
+   "value": 20,
+  "type": "#1f77b4",
+  "level": "#1f77b4",
+  "lev": 0,
+        "children": [
+          {
+        "name": "Anthropogenic terrestrial biome",
+          "value": 17,
+        "type": "#1f77b4",
+         "level": "#1f77b4",
+            "lev": 0,
+            "children": [
+              {
+                "name": "Dense settlement biome",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2,
+                "children": [
+                  {
+                    "name": "Urban biome",
+                    "value": 7,
+                    "type": "#1f77b4",
+                    "level": "#1f77b4",
+                    "lev": 2
+                  },
+                  
+                ]
+              },
+              {
+                "name": "Rangeland biome",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+              {
+                "name": "Village biome",
+                "value": 7,
+                "type": "#1f77b4",
+                "level": "#1f77b4",
+                "lev": 2
+              },
+            ]
+
+          },
+          {
+            "name": "Mangrove biome",
+              "value": 17,
+            "type": "#1f77b4",
+             "level": "#1f77b4",
+                "lev": 0,
+              },
+              {
+                "name": "Shrubland biome",
+                  "value": 17,
+                "type": "#1f77b4",
+                 "level": "#1f77b4",
+                    "lev": 0,
+                    "children": [
+                      {
+                        "name": "Montane shrubland biome",
+                        "value": 7,
+                        "type": "#1f77b4",
+                        "level": "#1f77b4",
+                        "lev": 2
+                      },
+                      {
+                        "name": "Subtropical shrubland biome",
+                        "value": 7,
+                        "type": "#1f77b4",
+                        "level": "#1f77b4",
+                        "lev": 2,
+                        "children": [
+                          {
+                            "name": "Mediterranean shrubland biome",
+                            "value": 7,
+                            "type": "#1f77b4",
+                            "level": "#1f77b4",
+                            "lev": 2
+                          }, 
+                        ]
+                      },
+                      {
+                        "name": "Temperate shrubland biome",
+                        "value": 7,
+                        "type": "#1f77b4",
+                        "level": "#1f77b4",
+                        "lev": 2
+                      },
+                      {
+                        "name": "Tidal mangrove shrubland",
+                        "value": 7,
+                        "type": "#1f77b4",
+                        "level": "#1f77b4",
+                        "lev": 2
+                      },
+                      {
+                        "name": "Xeric shrubland biome",
+                        "value": 7,
+                        "type": "#1f77b4",
+                        "level": "#1f77b4",
+                        "lev": 2
+                      },
+
+                    ]
+                  },
+                  {
+                    "name": "Tundra biome",
+                      "value": 17,
+                    "type": "#1f77b4",
+                     "level": "#1f77b4",
+                        "lev": 0,
+                        "children": [
+                          {
+                            "name": "Alpine tundra biome",
+                            "value": 7,
+                            "type": "#1f77b4",
+                            "level": "#1f77b4",
+                            "lev": 2
+                          }, 
+                        ]
+                      },
+                      {
+                        "name": "Woodland biome",
+                          "value": 17,
+                        "type": "#1f77b4",
+                         "level": "#336600",
+                            "lev": 1,
+                            "children": [
+                              {
+                                "name": "Savanna biome",
+                                "value": 7,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2,
+                                "children": [
+                                  {
+                                    "name": "Flooded savanna biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  },
+                                  {
+                                    "name": "Montane savanna biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  },
+                                  {
+                                    "name": "Subtropical savanna biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2,
+                                    "children": [
+                                      {
+                                        "name": "Mediterranean savanna biome",
+                                        "value": 7,
+                                        "type": "#1f77b4",
+                                        "level": "#1f77b4",
+                                        "lev": 2
+                                      }, 
+                                    ]
+                                  },
+                                  {
+                                    "name": "Temperate savanna biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  },
+                                  {
+                                    "name": "Tropical savanna biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  },
+                                  
+                                ]
+                              },
+                              {
+                                "name": "Subtropical woodland biome",
+                                "value": 7,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2,
+                                "children": [
+                                  {
+                                    "name": "Mediterranean woodland biome",
+                                    "value": 7,
+                                    "type": "#1f77b4",
+                                    "level": "#1f77b4",
+                                    "lev": 2
+                                  }, 
+                                ]
+                              },
+                              {
+                                "name": "Temperate woodland biome",
+                                "value": 7,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2
+                              },
+                              {
+                                "name": "Tropical woodland biome",
+                                "value": 7,
+                                "type": "#1f77b4",
+                                "level": "#1f77b4",
+                                "lev": 2
+                              },
+                            ]
+                          }
+                        ]
+                      }
+                        
+                       
